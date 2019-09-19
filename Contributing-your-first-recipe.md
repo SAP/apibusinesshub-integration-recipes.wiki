@@ -3,7 +3,7 @@ You are invited to claim your credentials as a thought leader by submitting Reci
 
 This is not a place for wikis, blogs or end to end scenarios, this repo focuses on code snippets. Each recipe is 'task sized'. It can be any day to day coding task that an Integration Developer needs to perform.
 
-⚠️ ⚠️Any Intellectual Property relevant material should not be posted here. All commits are in the "public domain". You will be credited if your best practice that gets merged to the repo after a review by our governance team. You can also be a part of this governance team to ensure only the best gets on this repo, know more.
+⚠️ ⚠️Any Intellectual Property (or Business Secret) relevant material should __**not**__ be posted here. All commits are in the "public domain". You will be credited if your best practice that gets merged to the repo after a review by our governance team. You can also be a part of this governance team to ensure only the best get on this repo, [know more](https://github.com/SAP-samples/cloud-integration-flow/wiki/Things-to-do-on-this-repo).
 
 ### Ensure before your start...
 1. Ensure Intellectual Property safety, be sure to publish original content that does not belong to or have references to content belonging to your employer, customer or partner. It is okay if you have already published your original content before on another platform in the public domain. Also have a read of our [licence](https://github.com/SAP-samples/cloud-integration-flow/blob/master/LICENSE.txt)
@@ -11,7 +11,7 @@ This is not a place for wikis, blogs or end to end scenarios, this repo focuses 
 ### You will need...
 1. A topic
     1. A frequent question with code as an answer.
-    1. A blog you wrote with code in it.
+    1. A blog you wrote with code in it. (__tip: An end to end scenario blog will yield 2 to 5 recipes__)
     1. Pick a topic requested by the community in the [issues](https://github.com/SAP-samples/cloud-integration-flow/issues)
 2. A git hub user, if not [sign up](https://github.com/join)
 
@@ -19,4 +19,14 @@ This is not a place for wikis, blogs or end to end scenarios, this repo focuses 
 ## Step 1: Fork the repo
 1. Navigate to [Integration Samples Repo](https://github.com/SAP-samples/cloud-integration-flow)
 
-## Step 2: Add a folder 
+## Step 2: Add a folder for your recipe
+
+## Step 3: Create the recipe readme.md
+1. Copy text from the [readme.md template](https://github.com/SAP-samples/cloud-integration-flow/wiki/%5BTemplate%5D-Readme.md) 
+
+## Step 4. Adding images and sample files
+
+## Step 5. Finishing your recipe
+### Adding related information
+### Adding input and output samples/images 
+
