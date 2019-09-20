@@ -15,23 +15,27 @@ This is not a place for wikis, blogs or end to end scenarios, this repo focuses 
     1. Pick a topic requested by the community in the [issues](https://github.com/SAP-samples/cloud-integration-flow/issues)
 2. A git hub user, if not [sign up](https://github.com/join)
 
-
-## Step 1: Fork the repo
+## Step 1: Fork the repo and sync the forked repo to you local system.
 1. Navigate to [SAP-Samples/cloud-integration-flow](https://github.com/SAP-samples/cloud-integration-flow)
-1. Click on the Fork button on the top right of your screen. You now get the entire integration accelerator repo in your account with edit rights.
+1. Click on the Fork button on the top right of your screen. You now get the entire integration accelerator repo in your account with _edit rights_.
+2. Click on the a green button that says "Copy or Download" on the right of the screen. 
+3. Click the link 'Open in desktop' on the dialog that opens on button click.
+4. You will be taken to the GitHub Desktop download site, go ahead download the app, if you do not already have it.
+5. Log in to your GitHub account from the GitHub Desktop app and sync your forked repo to your computer.
 
 ## Step 2: Add a folder with name describing your recipe
 1. In your fork, navigate to the __for__ folder, under the folder __Recipes__.
-2. Create your folder with a descriptive name describing your recipe such that the path reads 'cloud-integration-flow/Recipes/for/your-folder-name/'.
+2. Create your folder with a descriptive name describing your recipe such that the path reads '_cloud-integration-flow/Recipes/for/**recipe-to-do-something**/_'.
 
 ## Step 3: Create the recipe readme.md
-1. Copy text from the [readme.md template](https://github.com/SAP-samples/cloud-integration-flow/wiki/%5BTemplate%5D-Readme.md) 
+1. Copy text from the [readme.md template](https://github.com/SAP-samples/cloud-integration-flow/wiki/%5BTemplate%5D-Readme.md)
+
 
 ## Step 4. Adding images and sample files
 
 ## Step 5. Finishing your recipe
 ### Adding related information
-### Adding input and output samples/images 
+### Adding input and output samples/images
 
-## Step 6. Create a pull request
-
+## Step 6. Commit, Push and pull request
+**TIP: Do not submit more than one recipe folder per pull request, unless you are creating it for the first time. Yet it is advisable to keep them separate so that governance feedback on one recipe does not hold back the other.**
