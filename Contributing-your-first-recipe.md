@@ -6,7 +6,7 @@ This is not a place for wikis, blogs or end to end scenarios, this repo focuses 
 ⚠️ ⚠️Any Intellectual Property (or Business Secret) relevant material should __**not**__ be posted here. All commits are in the "public domain". You will be credited if your best practice that gets merged to the repo after a review by our governance team. You can also be a part of this governance team to ensure only the best get on this repo, [know more](https://github.com/SAP-samples/cloud-integration-flow/wiki/Things-to-do-on-this-repo#lead).
 
 ### Ensure before your start...
-1. Ensure Intellectual Property safety, be sure to publish original content that does not belong to or have references to content belonging to your employer, customer or partner. It is okay if you have already published your original content before on another platform in the public domain. Also have a read of our [licence](https://github.com/SAP-samples/cloud-integration-flow/blob/master/LICENSE.txt)
+1. Ensure Intellectual Property safety (yes, it is getting repetitive but is important), be sure to publish original content that does not belong to or have references to intellectual property belonging to your employer, customer or partner. It is okay if you have already published your original content before on another platform in the public domain. Also have a read of our [licence](https://github.com/SAP-samples/cloud-integration-flow/blob/master/LICENSE.txt)
 
 ### You will need...
 1. A topic
@@ -17,9 +17,12 @@ This is not a place for wikis, blogs or end to end scenarios, this repo focuses 
 
 
 ## Step 1: Fork the repo
-1. Navigate to [Integration Samples Repo](https://github.com/SAP-samples/cloud-integration-flow)
+1. Navigate to [SAP-Samples/cloud-integration-flow](https://github.com/SAP-samples/cloud-integration-flow)
+1. Click on the Fork button on the top right of your screen. You now get the entire integration accelerator repo in your account with edit rights.
 
-## Step 2: Add a folder for your recipe
+## Step 2: Add a folder with name describing your recipe
+1. In your fork, navigate to the __for__ folder, under the folder __Recipes__.
+2. Create your folder with a descriptive name describing your recipe such that the path reads 'cloud-integration-flow/Recipes/for/your-folder-name/'.
 
 ## Step 3: Create the recipe readme.md
 1. Copy text from the [readme.md template](https://github.com/SAP-samples/cloud-integration-flow/wiki/%5BTemplate%5D-Readme.md) 
@@ -29,4 +32,6 @@ This is not a place for wikis, blogs or end to end scenarios, this repo focuses 
 ## Step 5. Finishing your recipe
 ### Adding related information
 ### Adding input and output samples/images 
+
+## Step 6. Create a pull request
 
