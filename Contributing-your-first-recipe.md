@@ -1,41 +1,32 @@
 ## Introduction
-You are invited to claim your credentials as a thought leader by submitting Recipes, Reusable code and Samples on best practices for developing integration flows for developers across the globe to discover.
-
 This is not a place for wikis, blogs or end to end scenarios, this repo focuses on code snippets. Each recipe is 'task sized'. It can be any day to day coding task that an Integration Developer needs to perform.
 
 ⚠️ ⚠️Any Intellectual Property (or Business Secret) relevant material should __**not**__ be posted here. All commits are in the "public domain". You will be credited if your best practice that gets merged to the repo after a review by our governance team. You can also be a part of this governance team to ensure only the best get on this repo, [know more](https://github.com/SAP-samples/cloud-integration-flow/wiki/Things-to-do-on-this-repo#lead).
 
 ### Ensure before your start...
-1. Ensure Intellectual Property safety (yes, it is getting repetitive but is important), be sure to publish original content that does not belong to or have references to intellectual property belonging to your employer, customer or partner. It is okay if you have already published your original content before on another platform in the public domain. Also have a read of our [licence](https://github.com/SAP-samples/cloud-integration-flow/blob/master/LICENSE.txt)
+1. Ensure Intellectual Property safety (it is getting repetitive-yes, but is important). Be sure to publish original content that does not belong to or have references to intellectual property belonging to your employer, customer, partner or anyone else. It is okay if you have already published your original content before on another platform in the public domain. Also have a read of our [licence](https://github.com/SAP-samples/cloud-integration-flow/blob/master/LICENSE.txt)
+
+1. Ensure you have read [Integration Flow Design Guidelines on help.sap.com](https://help.sap.com/viewer/368c481cd6954bdfa5d0435479fd4eaf/Cloud/en-US/6803389050a0487ca16d534583414d2b.html ) and your sample code complies with these guidelines.
 
 ### You will need...
 1. A topic
     1. A frequent question with code as an answer.
-    1. A blog you wrote with code in it. (__tip: An end to end scenario blog will yield 2 to 5 recipes__)
+    1. A blog you wrote with code in it. (*tip: a typical end to end scenario blog will yield 2 to 5 recipes*)
     1. Pick a topic requested by the community in the [issues](https://github.com/SAP-samples/cloud-integration-flow/issues)
-2. A git hub user, if not [sign up](https://github.com/join)
+2. A git hub user, if you don't have one please [sign up](https://github.com/join)
+3. A git client, if you would like to make changes on your local system then submit it into the github repo - we recommend installing [Git Hub Desktop](https://desktop.github.com/) for its simplicity.
 
-## Step 1: Fork the repo and sync the forked repo to you local system.
-1. Navigate to [SAP-Samples/cloud-integration-flow](https://github.com/SAP-samples/cloud-integration-flow)
-1. Click on the Fork button on the top right of your screen. You now get the entire integration accelerator repo in your account with _edit rights_.
-2. Click on the a green button that says "Copy or Download" on the right of the screen. 
-3. Click the link 'Open in desktop' on the dialog that opens on button click.
-4. You will be taken to the GitHub Desktop download site, go ahead download the app, if you do not already have it.
-5. Log in to your GitHub account from the GitHub Desktop app and sync your forked repo to your computer.
-
-## Step 2: Add a folder with name describing your recipe
-1. In your fork, navigate to the __for__ folder, under the folder __Recipes__.
-2. Create your folder with a descriptive name describing your recipe such that the path reads '_cloud-integration-flow/Recipes/for/**recipe-to-do-something**/_'.
-
-## Step 3: Create the recipe readme.md
-1. Copy text from the [readme.md template](https://github.com/SAP-samples/cloud-integration-flow/wiki/%5BTemplate%5D-Readme.md)
-
-
-## Step 4. Adding images and sample files
-
-## Step 5. Finishing your recipe
-### Adding related information
-### Adding input and output samples/images
-
-## Step 6. Commit, Push and pull request
-**TIP: Do not submit more than one recipe folder per pull request, unless you are creating it for the first time. Yet it is advisable to keep them separate so that governance feedback on one recipe does not hold back the other.**
+## Recipe for writing recipes
+Step|Action|Description
+----|----|----
+Fork the repo | [how to fork a repo?](https://help.github.com/en/articles/fork-a-repo) | Forking the repo creates a copy of the repo in your account. You have full control over this forked repo. Changes to the forked repo can be pull into the original repo.
+Create recipe folder |  Folder path should be '_cloud-integration-flow/Recipes/for/**do-some-code-thing**/_' | In your forked repo, create a folder to put all content relating to the recipe. \[ tip: Best folder names that look like \<verb\>-\<object\> \]  |
+Copy all supporting artefacts | | Copy everything that you need for your recipe in the folder. Some examples screenshots of integration flow layout (the BPMN diagram), input screen, output screen, code; integration flow zip file, sample input or output files etc. *(tip: you can always come back and add more files if you forgot some.)* |
+Unzip all zip files | | _**legal requirement**_  you need to also unzip all zip files in folders with same name as the zip file in your recipe folder |
+Create readme.md | Copy [readme.md template](https://github.com/SAP-samples/cloud-integration-flow/wiki/%5BTemplate%5D-Readme.md) and save to file named readme.md | All recipes need to have a readme.md with a similar format. The template reduces the effort by pre-writing the markdown code, you only need to add your content.|
+Give the readme.md a title | Search '**do-some-code-thing**' and replace with your recipe name in readme.md | You should get 4 hits. The readme.md now has a title in line 1 and in line 3 you have customized links for users to raise enhancement, bug fix, documentation fix requests on your recipe.|
+Enter your details as author | Search '**author-name**' and replace with your name; Search '**author-profile**' replace with your github.com profile | You will have 2 hits on each search term. On line 5 of readme.md, your profile picture and your name will now be displayed. *( tip: upload your picture on your github profile and it will reflect on each recipe you post)* |
+Fill out the recipe as per template| | The rest of the template is self descriptive. Some general rules to follow: **any-text-like-this** is meant to be replaced with your content. Please *do not duplicate headings or sections* (line starting with \#). Please *do not change the sequence* of any content.  You can have multiple instances of any single template line (except headings) as needed |
+Commit, Push| | Submit content into your forked repo|
+Submit pull request | [creating a pull request from a forked repo](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork) | |
+Keep your fork synced | [Keep your fork updated with master](https://help.github.com/en/articles/fork-a-repo#keep-your-fork-synced) | if you need to update your recipes at a later date, it helps to keep your fork synced so that you can submit without any merge conflicts.

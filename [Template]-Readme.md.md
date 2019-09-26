@@ -1,41 +1,48 @@
-\# Name of the Recipe
-Two sentence description of the value add of the recipe
+\# do-some-code-thing
 
-\!\[Author Picture\]\(https://github.wdf.sap.corp/avatars/u/9999?s=50 \)\|\[Author\](https://github.wdf.sap.corp/Authorprofile \)\| \
+\\| \[Request Enhancement\]\(https://github.com/SAP-samples/cloud-integration-flow/issues/new?assignees=&labels=Recipe%20Fix,enhancement&template=recipe-request.md&title=Improve%20do-some-code-thing\) \\| \[Report a bug\]\(https://github.com/SAP-samples/cloud-integration-flow/issues/new?assignees=&labels=Recipe%20Fix,bug&template=bug_report.md&title=Issue%20with%20do-some-code-thing\) \\| \[Fix documentation\]\(https://github.com/SAP-samples/cloud-integration-flow/issues/new?assignees=&labels=Recipe%20Fix,documentation&template=bug_report.md&title=Docu%20fix%20do-some-code-thing\) \\|
+
+\!\[author-name\]\(https://github.com/author-profile.png?size=50\)\|\[author-name\](https://github.com/author-profile \)\| \
 \-\-\-\-\|\-\-\-\-\|
 
-\[Download the integration flow Sample\]\(Name.zip\)\
-\[Download the reuseable integration flow\]\(Name.zip\) - \[How to consume a reusable integration flow?\]\(\)
+two-sentence-description-of-the-value-add-of-the-recipe
+
+\[Download the integration flow Sample\]\(zip-file-name.zip\)\
+\[Download the reuseable integration flow\]\(zip-file-name.zip\)
 
 \#\# Recipe
 
 Step\|Code\|Why?\
 \-\-\-\-\|\-\-\-\-\|\-\-\-\-\
-Step1\|\'\'\'single line code\'\'\'\|explanation 
+a-phrase-describing-step \| \`\`\`single-line-of-code\`\`\` \| optional-short-explanation \|\
+a-phrase-describing-step \| \!\[imageOfCode\]\(name-of-screenshot.jpg\) \|optional-short-explanation \|
 
 \#\#\# Related Recipes\
-\* Upstream Recipes\
-\* Alternate Recipes
+\* \[upstream-recipe-name\]\(../upstream-recipe-folder-name\)\
+\* \[alternate-recipe-name\]\(../alternate-recipe-folder-name\)
 
 \#\# References\
-\* Blogs\
-\* Specs\
-\* Links
+\* \[title-of-blogs\]\(http-link\)\
+\* \[Specs\]\(http-link\)\
+\* \[Links\]\(http-link\)
 
 \#\# Sample integration flow\
-\!\[iflowimage\]\(name of screenshot.jpg\)\
-describe the flow of the integration flow
+describe-the-flow-of-the-integration-flow\
+\!\[iflowimage\]\(name-of-screenshot.jpg\)
+
 
 \#\#\# Sample Script\
-This is the script used in the sample\
+This is the script used in this sample\
 \`\`\`
-
+sample-script-goes-here
 \`\`\`
 
 \#\#\# Sample Input\
-\[Input file\]\(file name.jpg\)\
-Description of the input file
+Description-of-the-input-file\
+\[sample-input-file-description\]\(file-name\)\
+\!\[input-image\]\(name-of-the-screenshot.jpg\)
+
 
 \#\#\# Sample Output\
-\!\[Output Image\]\(Image name.jpg\)\
-Description of the output
+Description-of-the-output\
+\!\[Output Image\]\(Image name.jpg\)
