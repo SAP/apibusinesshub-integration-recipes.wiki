@@ -13,7 +13,7 @@ As this is a community driven initiative we rely on you for success of this repo
 
    1. **[Request Best Practices](https://github.com/SAP-samples/cloud-integration-flow/issues/new?assignees=&labels=enhancement&template=recipe-request.md&title=How+to++)**
    1. **[Report bugs in a recipe](https://github.com/SAP-samples/cloud-integration-flow/issues/new?assignees=&labels=&template=bug_report.md&title=)**
-   1. **[Report broken links]((https://github.com/SAP-samples/cloud-integration-flow/issues/new?assignees=&labels=&template=bug_report.md&title=Broken%20Link)**
+   1. **[Report broken links](https://github.com/SAP-samples/cloud-integration-flow/issues/new?assignees=&labels=&template=bug_report.md&title=Broken%20Link)**
    1. **Follow the repo** for new commits and issues raised by clicking on the '**Watch**' button  [ on the top right of the screen in the same group as 'Fork']
    1. **Encourage this repo** by giving it a star. If you like this concept, click on '**Star**' [on the top right of the screen] this is the GitHub equivalent of '👍 ' or 'like' or '+1'. This helps to get management approval for this initiative.
 
