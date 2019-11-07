@@ -1,4 +1,4 @@
-We are happy to welcome you to [Cloud Platform Integration Accelerators repo](https://github.com/SAP-samples/cloud-integration-flow) on SAP internal GitHub. This repo has **Recipes, Reusable code and Samples** to speed up Integration flows development. It is also a place to discover best practices. This repo is community driven so you have a say too!
+We are happy to welcome you to [Cloud Platform Integration Accelerators repo](https://github.com/SAP-samples/cloud-integration-flow) on SAP Samples GitHub. This repo has **Recipes, Reusable code and Samples** to speed up Integration flows development. It is also a place to discover best practices. This repo is community driven so you have a say too!
 
 ⚠️ ⚠️ This is ___not___ a place for wikis, blogs or end to end scenarios. Any Intellectual Property sensitive material should ___not___ be posted here. All commits are view able to all, even unauthenticated/anonymous users.
 
