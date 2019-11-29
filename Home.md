@@ -11,6 +11,6 @@ Each recipe is '___task sized___'. It focuses on only one thing hence is brief a
 As this repo is community driven there are many ways [you can contribute to this repo](https://github.com/SAP-samples/cloud-integration-flow/wiki/Things-to-do-on-this-repo) and __build your brand__;  recognizing [recipe contributors](https://github.com/SAP-samples/cloud-integration-flow/wiki/Contributors) is major feature for this repo. You can also [raise issues](https://github.com/SAP-samples/cloud-integration-flow/issues/new) to improve the repo or request recipes that you need.
 
 __Where do you start?__
-Getting started is easy with our [getting started guide](https://github.com/SAP-samples/cloud-integration-flow/wiki/getting-started)
+Getting started is easy with our [getting started guide](https://github.com/SAP-samples/apibusinesshub-integration-recipes/wiki/Contributing-your-first-recipe)
 
 
