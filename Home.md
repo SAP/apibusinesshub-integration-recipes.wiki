@@ -1,6 +1,6 @@
 We are happy to welcome you to [Cloud Platform Integration Accelerators repo](https://github.com/SAP-samples/cloud-integration-flow) on SAP Samples GitHub. This repo has **Recipes, Reusable code and Samples** to speed up Integration flows development. It is also a place to discover best practices. This repo is community driven so you have a say too!
 
-⚠️ ⚠️ This is ___not___ a place for wikis, blogs or end to end scenarios. Any Intellectual Property sensitive material should ___not___ be posted here. All commits are view able to all, even unauthenticated/anonymous users.
+⚠️ ⚠️ This is ___not___ a place for wikis, blogs or end to end scenarios. We typically avoid API Business Hub style package but of course, we accept several fully functional integration flows that solve a specific business problem. Any Intellectual Property sensitive material should ___not___ be posted here. All commits are view able to all, even unauthenticated/anonymous users.
 
 This repo focuses on code snippets that an Integration Developer needs to perform day to day tasks. We have concentrated effort on streamlining the format of the repo, so that developers find information quickly and efficiently. We expect developers to spend at the most 10 minutes to discover the best practice for their task at hand and consume it. 
 
