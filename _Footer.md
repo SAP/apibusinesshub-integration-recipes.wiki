@@ -1,0 +1,1 @@
+https://github.com/SAP/apibusinesshub-integration-recipes.wiki.git
